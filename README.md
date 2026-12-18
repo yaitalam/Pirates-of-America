@@ -1,2 +1,1 @@
-# Pirates-of-America
-Pirates of America
+Public release pending approval from the AFRL
